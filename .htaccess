@@ -1,0 +1,2 @@
+# Prevent direct web access to data and source files
+RedirectMatch 403 ^/(data|src)(/|$)

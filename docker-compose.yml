@@ -1,0 +1,10 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8080:80"
+    volumes:
+      - todo_data:/var/www/html/data
+
+volumes:
+  todo_data:
